@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smiley Face</title>
+
+    <style>
+        body {
+            text-align: center;
+            background-color: lightblue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <canvas id="myCanvas" width="300" height="300"></canvas>
+
+    <script>
+        var canvas = document.getElementById("myCanvas");
+        var ctx = canvas.getContext("2d");
+
+        // Face
+        ctx.beginPath();
+        ctx.arc(150, 150, 100, 0, 2 * Math.PI);
+        ctx.fillStyle = "yellow";
+        ctx.fill();
+        ctx.stroke();
+
+        // Left Eye
+        ctx.beginPath();
+        ctx.arc(115, 120, 10, 0, 2 * Math.PI);
+        ctx.fillStyle = "black";
+        ctx.fill();
+
+        // Right Eye
+        ctx.beginPath();
+        ctx.arc(185, 120, 10, 0, 2 * Math.PI);
+        ctx.fill();
+
+        // Smiling Mouth
+        ctx.beginPath();
+        ctx.arc(150, 150, 50, 0, Math.PI);
+        ctx.strokeStyle = "red";
+        ctx.lineWidth = 5;
+        ctx.stroke();
+    </script>
+
+</body>
+</html>
